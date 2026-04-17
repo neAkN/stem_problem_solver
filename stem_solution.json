@@ -1,0 +1,31 @@
+{
+    "input_problem": "\"An RC circuit has a resistor of 200 Ohms and a capacitor of 100 microFarads. The circuit is connected to a 24V battery. Calculate the time constant ($\\tau$) and determine the voltage across the capacitor after 0.04 seconds of charging.\"",
+    "classification": {
+        "subject": "Physics",
+        "topic": "RC Circuit",
+        "difficulty": "Intermediate"
+    },
+    "solution_details": {
+        "known_variables": {
+            "R": "200 Ohms",
+            "C": "100 microFarads (0.0001 F)",
+            "V_0": "24 V",
+            "t": "0.04 s"
+        },
+        "formulas_needed": [
+            "\\tau = R \\cdot C",
+            "V_C(t) = V_0(1 - e^{-\\frac{t}{\\tau}})"
+        ],
+        "solution_steps": [
+            "Identify the given parameters: Resistance (R = 200), Capacitance (C = 100e-6), Source Voltage (V0 = 24), and Time (t = 0.04).",
+            "Calculate the time constant (tau) using the formula tau = R * C. For this circuit, tau = 200 * 0.0001 = 0.02 seconds.",
+            "Set up the charging equation for the capacitor voltage: V_C(t) = V_0 * (1 - e^(-t/tau)).",
+            "Substitute the known values into the equation: V_C(0.04) = 24 * (1 - e^(-0.04 / 0.02)).",
+            "Simplify the exponent: -0.04 / 0.02 = -2.",
+            "Calculate the value of (1 - e^-2). Since e^-2 is approximately 0.135, the term becomes (1 - 0.135) = 0.865.",
+            "Multiply by the source voltage to find the final result: 24 * 0.865 = 20.76 V."
+        ],
+        "final_result_formula": "V_C(t) = V_0(1 - e^{-\\frac{t}{RC}})",
+        "latex_explanation": "LaTeX is a markup language used to display complex mathematical formulas clearly. In these formulas: \\tau (tau) represents the RC time constant, e is the mathematical constant approximately equal to 2.718 (base of the natural logarithm), and the superscript denotes an exponent."
+    }
+}

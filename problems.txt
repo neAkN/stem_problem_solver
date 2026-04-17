@@ -1,0 +1,1 @@
+"An RC circuit has a resistor of 200 Ohms and a capacitor of 100 microFarads. The circuit is connected to a 24V battery. Calculate the time constant ($\tau$) and determine the voltage across the capacitor after 0.04 seconds of charging."
